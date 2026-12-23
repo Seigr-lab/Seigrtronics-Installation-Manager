@@ -52,7 +52,7 @@ The Installation Manager tells you when there is a new version of itself or of a
 
 ## What we keep about you
 
-- Your e-mail address, encrypted, and for two weeks the one you had before it.
+- Your e-mail address, encrypted. If you change it, we keep the old one for two weeks, so that you can undo the change if somebody else made it. After that it is deleted the next time you use the Installation Manager.
 - The names Windows gives your computers, and when each signed in and was last used.
 - For each plug-in, a number that stands for the computer it is licensed on.
 - Your licences and purchases.
