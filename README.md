@@ -37,7 +37,7 @@ The number must be the same in all three places. Capital and small letters make 
 
 1. **Sign in.** Type your e-mail address, then the code we send to it. There is no password. The first time, this makes your account.
 2. **Save your recovery key.** It gets you back into your account if you can no longer read your e-mail. It is shown once.
-3. **Choose a plug-in** under **All plug-ins**. You pay on Stripe's page in your browser.
+3. **Choose a plug-in** under **All plug-ins**. You pay on Stripe's page in your browser. Sales are final: we do not refund plug-ins.
 4. **Press Install.** Windows asks for permission, because plug-ins go in a folder all programs share.
 
 If you have a licence code, press **Add a licence code** instead of paying.
@@ -55,7 +55,10 @@ The Installation Manager tells you when there is a new version of itself or of a
 - Your e-mail address, encrypted. If you change it, we keep the old one for two weeks, so that you can undo the change if somebody else made it. After that it is deleted the next time you use the Installation Manager.
 - The names Windows gives your computers, and when each signed in and was last used.
 - For each plug-in, a number that stands for the computer it is licensed on.
-- Your licences and purchases.
+- Your licences and purchases, with what you agreed to when you bought, and when.
+- If you bought a release on Bandcamp that comes with plug-ins: the number of that purchase. We take it and your e-mail address from Bandcamp's list of our sales, to give you your licence.
+- If you are a tester: the day you got your seat, and the music program you named.
+- What you tell us under **Help and feedback**: your words and picture, the versions and the music program shown there before you send, and our answers. We quote you only if you said that we may.
 
 We never see your card. You can save a copy of what we keep, or remove your account, in the Installation Manager.
 
@@ -65,7 +68,9 @@ Open Windows Settings, then **Apps**, then **Installed apps**, and remove **Seig
 
 ## Help
 
-[Open an issue](https://github.com/Seigr-lab/Seigrtronics-Installation-Manager/issues). Issues are public, so never write your e-mail address, a licence code or your recovery key there.
+In the Installation Manager, press **Help and feedback**. Only we read what you send there.
+
+If you cannot sign in or install it, [open an issue](https://github.com/Seigr-lab/Seigrtronics-Installation-Manager/issues). Issues are public, so never write your e-mail address, a licence code or your recovery key there.
 
 ## Licence
 
